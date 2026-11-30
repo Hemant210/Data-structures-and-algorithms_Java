@@ -12,26 +12,27 @@ class Node {
     }
 }
 */
+
 class Solution {
     public Node copyRandomList(Node head) {
-        if (head == null)
-            return null;
+        if(head == null) return null;
 
-        HashMap<Node, Node> oldToNew = new HashMap<>();
+        HashMap<Node, Node> map = new HashMap<>();
+        Node current = head;
 
-        Node curr = head;
-        while (curr != null) {
-            oldToNew.put(curr, new Node(curr.val));
-            curr = curr.next;
+        while(current != null){
+            map.put(current, new Node(current.val));
+            current = current.next;
         }
 
-        curr = head;
-        while (curr != null) {
-            oldToNew.get(curr).next = oldToNew.get(curr.next);
-            oldToNew.get(curr).random = oldToNew.get(curr.random);
-            curr = curr.next;
+        current = head;
+        while(current != null){
+            Node copy = map.get(current);
+            copy.next = map.get(current.next);
+            copy.random = map.get(current.random);
+            current = current.next;
         }
 
-        return oldToNew.get(head);
+        return map.get(head);
     }
 }
