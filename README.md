@@ -382,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -399,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0322-coin-change) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
@@ -431,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0222-count-complete-tree-nodes) |
 | [0226-invert-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
