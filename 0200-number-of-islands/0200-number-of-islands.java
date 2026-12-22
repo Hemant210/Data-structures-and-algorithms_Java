@@ -1,15 +1,15 @@
 class Solution {
-    public void DFS(int i, int j, boolean[][] vis, int m, int n, char[][] grid) {
-        if (i < 0 || j < 0 || i >= n || j >= m || vis[i][j] || grid[i][j] != '1') {
+    public void DFS(int i, int j, boolean[][] visited, int m, int n, char[][] grid) {
+        if (i < 0 || j < 0 || i >= n || j >= m || visited[i][j] || grid[i][j] != '1') {
             return;
         }
 
-        vis[i][j] = true;
+        visited[i][j] = true;
 
-        DFS(i + 1, j, vis, m, n, grid);
-        DFS(i - 1, j, vis, m, n, grid);
-        DFS(i, j + 1, vis, m, n, grid);
-        DFS(i, j - 1, vis, m, n, grid);
+        DFS(i + 1, j, visited, m, n, grid);
+        DFS(i - 1, j, visited, m, n, grid);
+        DFS(i, j + 1, visited, m, n, grid);
+        DFS(i, j - 1, visited, m, n, grid);
     }
 
     public int numIslands(char[][] grid) {
