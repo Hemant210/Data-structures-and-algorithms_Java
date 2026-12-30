@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0322-coin-change) |
+| [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0496-next-greater-element-i](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0496-next-greater-element-i) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0540-single-element-in-a-sorted-array) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0316-remove-duplicate-letters) |
 | [0387-first-unique-character-in-a-string](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0392-is-subsequence) |
+| [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
 | [0443-string-compression](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0678-valid-parenthesis-string) |
@@ -415,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -436,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0322-coin-change) |
+| [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -474,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0200-number-of-islands) |
+| [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
 ## Linked List
 |  |
 | ------- |
@@ -619,4 +624,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0133-clone-graph) |
+| [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
