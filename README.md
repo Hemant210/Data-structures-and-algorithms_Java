@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0560-subarray-sum-equals-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0875-koko-eating-bananas) |
+| [0909-snakes-and-ladders](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0909-snakes-and-ladders) |
 | [0912-sort-an-array](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0912-sort-an-array) |
 | [0994-rotting-oranges](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0994-rotting-oranges) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/2073-time-needed-to-buy-tickets) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0073-set-matrix-zeroes) |
 | [0130-surrounded-regions](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0200-number-of-islands) |
+| [0909-snakes-and-ladders](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0994-rotting-oranges) |
 | [2965-find-missing-and-repeated-values](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/2965-find-missing-and-repeated-values) |
 ## Bit Manipulation
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [0909-snakes-and-ladders](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0994-rotting-oranges) |
 ## Binary Tree
 |  |
