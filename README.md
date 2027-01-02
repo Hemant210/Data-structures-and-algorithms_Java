@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0392-is-subsequence) |
 | [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
+| [0433-minimum-genetic-mutation](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0433-minimum-genetic-mutation) |
 | [0443-string-compression](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0678-valid-parenthesis-string) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0387-first-unique-character-in-a-string) |
+| [0433-minimum-genetic-mutation](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0433-minimum-genetic-mutation) |
 | [0496-next-greater-element-i](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0567-permutation-in-string) |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0322-coin-change) |
 | [0399-evaluate-division](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0399-evaluate-division) |
+| [0433-minimum-genetic-mutation](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0433-minimum-genetic-mutation) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -655,4 +658,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0207-course-schedule) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0433-minimum-genetic-mutation](https://github.com/Hemant210/Data-structures-and-algorithms_Java/tree/master/0433-minimum-genetic-mutation) |
 <!---LeetCode Topics End-->
